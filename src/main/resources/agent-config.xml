@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<agent-config>
+    <!-- Продолжительность сбора статистики в секундах -->
+    <duration>5</duration>
+
+    <!-- Классы и методы, которые необходимо отслеживать -->
+    <classes>
+        <class name="com.advanced.javaAdvanced.service.TestService">
+            <method>doWork</method>
+            <method>anotherWork</method>
+        </class>
+    </classes>
+</agent-config>
