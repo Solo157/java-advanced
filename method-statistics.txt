@@ -1,0 +1,2 @@
+com.advanced.javaAdvanced.service.TestService.doWork = 1
+com.advanced.javaAdvanced.service.TestService.anotherWork = 1
