@@ -12,6 +12,7 @@
 	<modules>
 		<module>myJavaAgent</module>
 		<module>myCustomCache</module>
+		<module>PracticeModule</module>
 	</modules>
 
 	<properties>
